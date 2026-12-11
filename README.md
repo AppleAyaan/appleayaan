@@ -6,7 +6,7 @@
 
 💼 agile swe intern @ [**TribalScale**](https://www.tribalscale.com/) 
 
-🏆 i won @ [**OpenClaw**](https://useagora.vercel.app/) and [**Cursor**](https://useelenchus.vercel.app/) during TTW 2026!!
+🏆 3x hackathon winner @ [**OpenClaw**](https://useagora.vercel.app/), [**Cursor**](https://useelenchus.vercel.app/), [**Supabase**](https://supabase.com/builderday/city/toronto/p/supasecure)
 
 🔭 checkout my website: [**ayaanfaisal.com!**](https://www.ayaanfaisal.com)
 
