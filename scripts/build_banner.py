@@ -66,7 +66,7 @@ PROJECTS = [
     ("agora", "💰", "agora.jpg"),
     ("elenchus", "🧐", "elenchus.jpg"),
     ("geosify", "🏝️", "geosify.jpg"),
-    ("watsmygpa", "👨‍🎓", "watsmygpa.jpg"),
+    ("supasecure", "🔐", "supasecure.jpg"),
 ]
 CARD_W, CARD_H, CARD_GAP = 250, 156, 28
 
@@ -419,7 +419,7 @@ def build():
         ]
     )
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="ayaan faisal: welcome to my github. always building, experimenting, tokenmaxxing. you can just build things. featured projects: agora, elenchus, geosify, watsmygpa. student at uwaterloo, previously swe at tribalscale, seeking summer 2027 internships.">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="ayaan faisal: welcome to my github. always building, experimenting, tokenmaxxing. you can just build things. featured projects: agora, elenchus, geosify, supasecure. student at uwaterloo, previously swe at tribalscale, seeking summer 2027 internships.">
 <style>
 {style}
 </style>
