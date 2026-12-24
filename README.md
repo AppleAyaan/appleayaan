@@ -4,7 +4,7 @@
 
 🎓 2B math @ [**University of Waterloo**](https://uwaterloo.ca/) 
 
-💼 agile swe intern @ [**TribalScale**](https://www.tribalscale.com/) 
+💼 prev. swe intern @ [**TribalScale**](https://www.tribalscale.com/) 
 
 🏆 3x hackathon winner @ [**OpenClaw**](https://useagora.vercel.app/), [**Cursor**](https://useelenchus.vercel.app/), [**Supabase**](https://supabase.com/builderday/city/toronto/p/supasecure)
 
