@@ -26,7 +26,7 @@ An Apple-style ad on a minimal profile: light, simple, clean, fast, with smooth 
 | 2.25–4.7s | *always* + a rolling italic word in ice gradient: **building. 🛠️** → **experimenting. 🧪** → **tokenmaxxing. 💸** Each word blur-crossfades into the next |
 | 4.75–6.3s | **you can just *build* things.** blurs in, slowly pushes in, then blurs out |
 | 6.35–8.3s | featured projects: four screenshot cards (taken from each repo's README) blur in left to right, staggered 0.09s: **agora 💰 · elenchus 🧐 · geosify 🏝️ · watsmygpa 👨‍🎓**, with a slow push-in |
-| 8.35–10.2s | status lines blur in staggered 0.15s, each decode-scrambling (gray noise → ink, 8 frames × 45ms); the @ is ice blue, and the logos pop in after the text: 🎓 student @ uwaterloo [crest] · 💼 interning @ tribalscale [mark] · 🔭 seeking summer 2027 internships |
+| 8.35–10.2s | status lines blur in staggered 0.15s, each decode-scrambling (gray noise → ink, 8 frames × 45ms); the @ is ice blue, and the logos pop in after the text: 🎓 student @ uwaterloo [crest] · 💼 prev. swe @ tribalscale [mark] · 🔭 seeking summer 2027 internships |
 | 10.25–11.35s | end lockup: the headshot (circle) blurs in beside the name, like a logo |
 | 11.35–12.0s | the headshot dissolves and the name glides back to center, which is the frame at 0.0s, so there's no blank frame at the loop |
 

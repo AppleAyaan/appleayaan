@@ -56,7 +56,7 @@ HERO = ("you can just ", "build", " things.")
 # with fontTools, update if the text changes)
 STATUS = [
     ("🎓", "student @ uwaterloo", "uw", 322.8),
-    ("💼", "interning @ tribalscale", "ts", 343.1),
+    ("💼", "prev. swe @ tribalscale", "ts", 352.1),
     ("🔭", "seeking summer 2027 internships", None, 521.9),
 ]
 EMOJI_W = 42  # approximate system emoji advance at 36px
@@ -419,7 +419,7 @@ def build():
         ]
     )
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="ayaan faisal: welcome to my github. always building, experimenting, tokenmaxxing. you can just build things. featured projects: agora, elenchus, geosify, watsmygpa. student at uwaterloo, interning at tribalscale, seeking summer 2027 internships.">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="ayaan faisal: welcome to my github. always building, experimenting, tokenmaxxing. you can just build things. featured projects: agora, elenchus, geosify, watsmygpa. student at uwaterloo, previously swe at tribalscale, seeking summer 2027 internships.">
 <style>
 {style}
 </style>
